@@ -1,0 +1,173 @@
+{
+  "client": "juliafellowscounsellor.co.uk",
+  "platform": "flat",
+  "reference": {
+    "kind": "chosen",
+    "demo": "demo-counsellor",
+    "why": "Julia's previous website was purple-branded and this is the library's counsellor demo in the same plum register: calm, warm and professional for a long-established integrative counsellor."
+  },
+  "palette_slug": "deep-plum",
+  "pairing_slug": "modern-pro",
+  "hero_type": "hero hero--half hero--entrance",
+  "nav_style": "two-tier",
+  "deviations_from_demo": {
+    "hero--entrance": "master template 1.7.29 motion standard (Polish Standard 5); the demo predates it",
+    "no section-label eyebrows": "her copy supplies none; eyebrows would be our words (Content Integrity rule 0)",
+    "no hero ticks": "no tick-point wording in her copy; her credentials line is shown whole instead",
+    "no nav__cta": "the demo's 'Book a Session' is our wording and design rule 13 forbids a CTA duplicating a menu item",
+    "index why-choose cards -> counselling-room split": "her paragraph for that band has no titles to fill feature cards; a split with the room photo carries it",
+    "index testimonials dropped": "she supplied no testimonials; none are ever invented",
+    "about qualifications/approach/values/testimonial/cta dropped": "her About Therapy copy is six paragraphs with no headings; the page is the about-hero, a story-split, a pull-quote of her own paragraph and a location split that carries the page's CTA buttons",
+    "contact map dropped": "she gave no street address, only New Barnet EN5",
+    "cookie banner kept, no cookies-policy.html": "the master banner is kept byte for byte with its link pointed at privacy.html#cookies, whose Cookies section says truthfully what the site stores; Rick's page list has no separate cookie policy page",
+    "about-therapy: her paragraphs as body text": "her sentences are ordinary paragraphs, so no quote styling: a two-col-text band, then her offer and location in the split with the buttons",
+    "the-practice: BACP definitions as blockquotes": "the two definitions are quotations, each a .blockquote with her source line as the cite",
+    "split buttons use .cta-banner__buttons": "the library's grouped-CTA row (COMPONENTS.md uses it outside the CTA band in .contact-info); .hero__actions stays in the hero only",
+    "--color-secondary-dark #956E3E -> #87643A": "the gold label text was 4.34:1 on the page background; #87643A gives 5.08:1 on bg and 4.59:1 on bg-alt"
+  },
+  "pages": [
+    {
+      "slug": "index",
+      "archetype": "home",
+      "sections": [
+        "nav",
+        "hero",
+        "intro",
+        "services-overview",
+        "counselling-room",
+        "cta",
+        "footer"
+      ]
+    },
+    {
+      "slug": "about-therapy",
+      "archetype": "about",
+      "sections": [
+        "nav",
+        "about-hero",
+        "reasons",
+        "location",
+        "footer"
+      ]
+    },
+    {
+      "slug": "the-practice",
+      "archetype": "about",
+      "sections": [
+        "nav",
+        "page-header",
+        "about",
+        "definitions",
+        "insight",
+        "footer"
+      ]
+    },
+    {
+      "slug": "contact",
+      "archetype": "contact",
+      "sections": [
+        "nav",
+        "page-header",
+        "contact-form",
+        "footer"
+      ]
+    },
+    {
+      "slug": "privacy",
+      "archetype": "legal",
+      "sections": [
+        "nav",
+        "page-header",
+        "privacy-content",
+        "footer"
+      ]
+    },
+    {
+      "slug": "404",
+      "archetype": "error",
+      "sections": [
+        "nav",
+        "404",
+        "404-message",
+        "footer"
+      ]
+    }
+  ],
+  "image_slots": [
+    {
+      "id": "home-hero",
+      "page": "index",
+      "slot": "images/counselling-room-new-barnet.jpg",
+      "source": "generate",
+      "intent": "calm private counselling room in a North London house, two armchairs at a slight angle, soft daylight, plants and books, plum cream and tan accents, no people"
+    },
+    {
+      "id": "home-intro",
+      "page": "index",
+      "slot": "images/armchair-reading-corner.jpg",
+      "source": "generate",
+      "intent": "portrait-format corner of the same room: one armchair, side table, lamp, plant and shelves, soft daylight, no people"
+    },
+    {
+      "id": "home-room",
+      "page": "index",
+      "slot": "images/tea-by-the-window.jpg",
+      "source": "generate",
+      "intent": "a cup of tea on a sill by a window looking onto a leafy North London garden, soft daylight, muted plum and cream, no people"
+    },
+    {
+      "id": "about-hero",
+      "page": "about-therapy",
+      "slot": "images/quiet-space-for-reflection.jpg",
+      "source": "generate",
+      "intent": "portrait-format quiet window seat with cushions, books and a plant in soft daylight, plum and cream, no people"
+    },
+    {
+      "id": "about-location",
+      "page": "about-therapy",
+      "slot": "images/leafy-street-new-barnet.jpg",
+      "source": "generate",
+      "intent": "tree-lined residential street of Edwardian houses in North London in soft morning light, no people, no readable signs"
+    },
+    {
+      "id": "practice-doorway",
+      "page": "the-practice",
+      "slot": "images/practice-doorway-new-barnet.jpg",
+      "source": "generate",
+      "intent": "an open door from a hallway into the counselling room, armchair by a sash window, no people"
+    },
+    {
+      "id": "practice-side-table",
+      "page": "the-practice",
+      "slot": "images/practice-side-table.jpg",
+      "source": "generate",
+      "intent": "side table with water jug, glasses, tissues and notebook beside the armchair, no people"
+    }
+  ],
+  "repeating_archetype": "about",
+  "slice_approved": "2026-12-01T12:00:00Z",
+  "client_copy": {
+    "map": "build-scripts/client-copy.json"
+  },
+  "slice_approved_note": "unattended 2026-12-01: slice passed gates and a blind critic, critic faults fixed; Rick asked for no mid-build stops (recorded by the coordinator; the gate accepts only a timestamp in slice_approved)",
+  "source_site": "http://juliafellowscounsellor.co.uk",
+  "built_site": "http://127.0.0.1:8731/",
+  "source_capture": "portal-content/existing-site",
+  "source_map": {
+    "welcome": "",
+    "about-therapy": "about-therapy",
+    "the-practice": "the-practice",
+    "contact": "contact"
+  },
+  "forwarding_pages": {
+    "2/Welcome.html": "/",
+    "3/About-Therapy.html": "/about-therapy.html",
+    "4/The-Practice.html": "/the-practice.html",
+    "5/Contact-Me.html": "/contact.html",
+    "barnet-hadley-wood/index.html": "/",
+    "barnet-hadley-wood/1/Welcome.html": "/",
+    "barnet-hadley-wood/2/About-Therapy.html": "/about-therapy.html",
+    "barnet-hadley-wood/3/The-Practice.html": "/the-practice.html",
+    "barnet-hadley-wood/7/Contact.html": "/contact.html"
+  }
+}
