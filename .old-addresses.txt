@@ -1,6 +1,6 @@
 # Every address this site has had. The weekly old-address guard (Ai-Editor scripts/address_guard.py)
 # checks each one still works and forwards it if not. Add lines freely; never remove one.
-# archive: portal-content/existing-site (2016 Wayback capture)
+# archive: done
 /
 /about-therapy.html
 /the-practice.html
@@ -14,3 +14,8 @@
 /barnet-hadley-wood/2/About-Therapy.html
 /barnet-hadley-wood/3/The-Practice.html
 /barnet-hadley-wood/7/Contact.html
+/privacy.html
+/barnet-hadley-wood/features/form/captcha.php
+/barnet-hadley-wood/login.php
+/features/form/captcha.php
+/login.php
